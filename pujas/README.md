@@ -28,7 +28,7 @@ Tied to a specific yearly festival or observance:
 - `janmashtami-puja.tex` — Kṛṣṇa Janmāṣṭamī.
 - `siddhivinayaka-puja.tex` — Siddhivināyaka pūjā.
 - `rishi-panchami-puja.tex` — Ṛṣipañcamī vratam (pūjā to the Saptarṣis and Arundhatī).
-- `vamana-puja.tex` — Śravaṇa-dvādaśī vratam: Vāmana pūjā (Agni Purāṇa, adhyāya 189).
+- `vamana-puja.tex` — Vāmana pūjā for Śravaṇa-dvādaśī (Bhādrapada śukla dvādaśī). Mantras, aṅga-pūjā and order from Agni Purāṇa 189; the frame from the Ekādaśī pūjā and other verses from the vrata-paribhāṣā appendix, each footnoted. Readings from `../kathas/vamana-jayanti/`.
 - `uma-maheshvara-puja.tex` — Umā-Maheśvara pūjā.
 - `sarasvati-puja.tex` — Sarasvatī pūjā.
 - `dhanvantari-puja.tex` — Dhanvantari pūjā.
