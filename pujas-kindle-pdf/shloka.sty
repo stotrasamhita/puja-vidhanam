@@ -13,6 +13,8 @@
 \newbox\@tempboxb
 \newbox\@tempboxc
 \newbox\@tempboxd
+\newbox\@tempboxe
+\newbox\@tempboxf
 
 \RequirePackage[no-math]{fontspec}
 \defaultfontfeatures{Scale=MatchLowercase,Mapping=tex-text}
@@ -280,6 +282,7 @@
 \hbox{\hbox to \@tempdima{\unhbox\@tempboxc}}\shlokamidskip%
 \hbox{\hskip\shlokaspaceskip\hbox to \@tempdimb{\unhbox\@tempboxf}॥\relax \nextShloka॥}}\hfil}%
 }
+
 \newcommand{\fourlineindentedshlokaStar}[4]{%
 \vskip\shlokavskip\vsp
 \setbox\@tempboxa=\hbox{\ShlokaStrut #1}%
